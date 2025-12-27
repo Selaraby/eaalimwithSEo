@@ -1,0 +1,198 @@
+*,b{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+.container{
+    width: 80%;
+    margin: auto;
+}
+
+
+/************************************* Start Header ************************************************/
+
+.header-bar {
+    width: 100%;
+    height: 100vh;
+    padding-top: 20px;
+    background-image: url(../photos/haidan-ezw88LEPMjw-unsplash.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* إزالة النقاط والهوامش */
+.links ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex; /* لعمل قائمة أفقية */
+    gap: 20px; /* مسافة بين العناصر الرئيسية */
+}
+
+/* عناصر القائمة الرئيسية */
+.links ul > li {
+    position: relative; /* مهم للقوائم الفرعية */
+}
+
+/* روابط القائمة الرئيسية */
+.links ul > li > a {
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+    font-weight: 700;
+    padding: 10px 15px;
+    display: block;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+/* تأثير hover للقائمة الرئيسية */
+.links ul > li > a:hover {
+    background-color: #4a4c4e;
+}
+
+/* القوائم الفرعية */
+.links ul li ul {
+    display: none; /* مخفية افتراضياً */
+    position: absolute;
+    top: 100%; /* أسفل العنصر الرئيسي */
+    left: 0;
+    background-color: #4a4c4e;
+    min-width: 180px;
+    border-radius: 5px;
+    padding: 5px 0;
+    z-index: 100;
+}
+
+/* عناصر القوائم الفرعية */
+.links ul li ul li a {
+    padding: 10px 15px;
+    color: white;
+    display: block;
+}
+
+/* تأثير hover للقائمة الفرعية */
+.links ul li ul li a:hover {
+    background-color: #27292b;
+}
+
+/* إظهار القائمة الفرعية عند المرور */
+.links ul li:hover > ul {
+    display: block;
+}
+
+
+/* حاوية الأزرار */
+.buttons {
+    display: flex;          /* ترتيب الأزرار بجانب بعض */
+    gap: 20px;              /* مسافة بين الأزرار */
+    justify-content: center; /* توسيط الأزرار أفقيًا */
+    padding: 20px 0;        /* مسافة من الأعلى والأسفل */
+}
+
+/* الزر العام */
+.buttons button {
+    padding: 12px 25px;         /* مساحة داخلية للزر */
+    font-size: 16px;            /* حجم الخط */
+    font-weight: bold;           /* خط عريض */
+    text-transform: uppercase;   /* كل الحروف كبيرة */
+    border: none;               /* إزالة الحدود الافتراضية */
+    border-radius: 8px;         /* حواف مستديرة */
+    cursor: pointer;            /* يظهر اليد عند المرور بالماوس */
+    transition: all 0.3s ease; /* تأثير سلس عند التغيير */
+}
+
+/* زر الحجز */
+.btn-freetrail {
+    background-color: #28a745;  /* أخضر */
+    color: white;
+}
+
+.btn-freetrail:hover {
+    background-color: #218838;  /* أخضر أغمق عند المرور */
+}
+
+/* زر المكتبة */
+.btn-library {
+    background-color: #007bff;  /* أزرق */
+    color: white;
+}
+
+.btn-library:hover {
+    background-color: #0056b3;  /* أزرق أغمق عند المرور */
+}
+
+/************************************* End Header ************************************************/
+
+
+/************************************* Start Protect ************************************************/
+.Protect{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.Protect .protect-content{
+    display: flex;
+    gap: 20px;
+}
+
+
+.Protect .protect-content .protect-content-text h2{
+    text-align: center;
+    font-size: 700;
+    font-weight: bold;
+    margin-bottom: 50px;
+    color: #016a19;
+    text-transform: uppercase;
+}
+
+.Protect .protect-content .protect-content-text p{
+
+    font-size: 19px;
+    line-height: 1.7;
+    color: #27292b;
+    margin-bottom: 16px;
+    letter-spacing: 0.3px;   /* خفيف جدًا */
+    text-align: justify;     /* توزيع الكلام بشكل أنيق */
+
+}
+
+.Protect .protect-content .protect-content-text .Protect{
+    padding: 12px 25px;         /* مساحة داخلية للزر */
+    font-size: 16px;            /* حجم الخط */
+    font-weight: bold;           /* خط عريض */
+    text-transform: uppercase;   /* كل الحروف كبيرة */
+    border: none;               /* إزالة الحدود الافتراضية */
+    border-radius: 8px;         /* حواف مستديرة */
+    cursor: pointer;            /* يظهر اليد عند المرور بالماوس */
+    background-color: #28a745;  /* أخضر */
+    color: white;
+    transition: all 0.3s ease;
+
+}
+
+
+
+
+
+
+
+
+
+/************************************* End Protect ************************************************/
+
+
+
+
+
+
+/************************************* start media query *********************************************/
+
+
+/************************************* end media query *********************************************/
